@@ -5,3 +5,4 @@ Welcome to the ci-hackathon-app wiki!
 - [Technologies](https://github.com/Code-Institute-Community/ci-hackathon-app/wiki/Technologies)
 - [Testing](https://github.com/Code-Institute-Community/ci-hackathon-app/wiki/Testing)
 - [User Stories](https://github.com/Code-Institute-Community/ci-hackathon-app/wiki/User-Stories)
+- [Wireframes](https://github.com/Code-Institute-Community/ci-hackathon-app/wiki/Wireframes)
