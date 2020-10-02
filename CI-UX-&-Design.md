@@ -1,3 +1,15 @@
+# Framework
+
+- [Bootstrap 4.5.x](https://getbootstrap.com/)
+
+For this application, we are using **Bootstrap version 4.5** to align with our current Django lessons on the Full-Stack Frameworks module.
+
+This will also allow us to utilize **django-crispy-forms** for cleaner forms.
+
+---
+
+# Color Scheme
+
 *Palette*: **Primary Colors**
 
 | `--p-orange` | `--p-blue` | `--p-grey` | `--p-navy` | `--p-red` |
@@ -43,3 +55,22 @@ element {
     background-color: var(--bg-grey);
 }
 ```
+
+---
+
+# Icons
+
+- [Font Awesome 5.14](https://fontawesome.com/)
+
+Please be sure to use the Font Awesome version 5 icon set, not version 4.
+
+Library of all Font Awesome version 5 [free icons](https://fontawesome.com/icons?d=gallery&m=free).
+
+---
+
+# Typography
+
+- [Montserrat](https://fonts.google.com/specimen/Montserrat) : primary font-family, with `sans-serif` fallback.
+- [Rubik](https://fonts.google.com/specimen/Rubik) : secondary font-family, with `sans-serif` fallback.
+
+Both fonts above come from [Google Fonts](https://fonts.google.com/).
