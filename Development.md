@@ -15,14 +15,14 @@ In order to run this project locally on your own system, you will need the follo
 
 Next, there's a series of steps to take in order to proceed with local deployment:
 
-- Clone this GitHub repository by clicking the green "*Code*" button above, in order to [download the project as a zip-file](https://github.com/Code-Institute-Community/ci-hackathon-app/archive/master.zip) (*remember to unzip it first*), or by entering the following command into the Git CLI terminal:
+- Clone this GitHub repository by [downloading the project as a zip-file](https://github.com/Code-Institute-Community/ci-hackathon-app/archive/master.zip) (*remember to unzip it first*), or by entering the following command into the Git CLI terminal:
     - `git clone https://github.com/Code-Institute-Community/ci-hackathon-app.git`
 - Navigate to the root directory after unpacking the files.
     - `cd <path to root directory>`
 - Create a `.env` file with the specified variables.
     - `touch .env`
-    - View our example [.env_sample](../blob/master/.env_sample) file for reference.
-- Install all requirements from the [requirements.txt](../blob/master/requirements.txt) file:
+    - View our example [.env_sample](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/.env_sample) file for reference.
+- Install all requirements from the [requirements.txt](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/requirements.txt) file:
     - `pip3 install -r requirements.txt`
 - Launch the Django project:
     - `python3 manage.py runserver`
@@ -47,7 +47,7 @@ Once the database migrations and superuser have been successfully completed, Dja
 
 *(NOTE: this is not the actual schema yet, and will be updated soon.)*
 
-![flow-chart](../blob/master/static/img/flow-chart.png?raw=true "flow-chart")
+![flow-chart](../../blob/master/static/img/flow-chart.png?raw=true "flow-chart")
 
 - Once you're happy with all changes, you can commit and push your code to the appropriate branch:
     - `git add <files>`
@@ -55,10 +55,17 @@ Once the database migrations and superuser have been successfully completed, Dja
     - `git push origin <BRANCH_NAME>`
     - *reminder: do **not** attempt to push to the **master** branch!*
 - Finally, you will need to open a [Pull Request](https://github.com/Code-Institute-Community/ci-hackathon-app/pulls) on GitHub, detailing all required information:
-    - What specific changes are you requesting?
-    - What impact will these changes make to the project?
-    - Are there any known bugs/issues remaining with these changes?
-        - *please try to fix these before submitting a PR*
-    - Any additional context necessary for the code review.
+  - If you've added code that should be tested, please attempt to add the required tests.
+  - Make sure you address any known issues/bugs/warnings/errors.
+  - If you make visual changes, please include tested screenshots.
+  - If you make any existing code better, please let us know in your PR description.
+  - Assign yourself as the **Assignee** on the PR.
+  - Assign the **help wanted** label to your PR.
+  - Assign the appropriate **Project** to your PR.
+  - If contributing to specific User Stories, please be sure to include the appropriate User Story ID.
+    - **#M01** (Miscellaneous User Story #01)
+    - **#P02** (Participant User Story #02)
+    - **#S03** (Staff User Story #03)
+    - **#A04** (Admin User Story #04)
 
 Happy Coding, and thanks for Contributing to the Code Institute Community!
