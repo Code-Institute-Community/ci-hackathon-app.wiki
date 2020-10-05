@@ -47,7 +47,7 @@ Once the database migrations and superuser have been successfully completed, Dja
 
 *(NOTE: this is not the actual schema yet, and will be updated soon.)*
 
-![flow-chart](../../blob/master/static/img/flow-chart.png?raw=true "flow-chart")
+![flow-chart](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/flow-chart.png?raw=true "flow-chart")
 
 - Once you're happy with all changes, you can commit and push your code to the appropriate branch:
     - `git add <files>`
