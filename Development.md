@@ -43,11 +43,9 @@ Next, there's a series of steps to take in order to proceed with local deploymen
 - Launch the Django project once again:
     - `python3 manage.py runserver`
 
-Once the database migrations and superuser have been successfully completed, Django should migrate the existing `migrations.py` files from each app to configure the following relational schema:
+Once the database migrations and superuser have been successfully completed, Django should migrate the existing `migrations.py` files from each app to configure the following schema:
 
-*(NOTE: this is not the actual schema yet, and will be updated soon.)*
-
-![flow-chart](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/flow-chart.png?raw=true "flow-chart")
+![Hackathon ERD](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/documentation/hackathon-ERD.png?raw=true "Hackathon ERD")
 
 - Once you're happy with all changes, you can commit and push your code to the appropriate branch:
     - `git add <files>`
