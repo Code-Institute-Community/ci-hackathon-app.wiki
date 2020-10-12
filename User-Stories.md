@@ -14,6 +14,8 @@
 
 ## Participant User Stories
 
+![Hackathon Participant Use-Case](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/documentation/hackathon-use-case--participant.png?raw=true "Hackathon Participant Use-Case")
+
 - [ ] #P01. **As Participant, I would like to register an account.**
   - Registration should include the following details:
     - First Name
@@ -75,7 +77,9 @@
 
 ---
 
-## CI Staff User Stories
+## CI Staff/Judge User Stories
+
+![Hackathon Staff/Judge Use-Case](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/documentation/hackathon-use-case--judge.png?raw=true "Hackathon Staff/Judge Use-Case")
 
 - [ ] #S01. **As Staff, I would like to register an account.**
   - Registration should include the following details:
@@ -123,6 +127,8 @@
 ---
 
 ## CI Staff (Admin) User Stories
+
+![Hackathon Staff/Admin Use-Case](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/documentation/hackathon-use-case--organizer.png?raw=true "Hackathon Staff/Admin Use-Case")
 
 - [ ] #A01. **As Admin, I would like to be able to do any/all items that Staff have.**
 
