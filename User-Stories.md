@@ -148,8 +148,12 @@
 
 - [ ] #A04. **As Admin, I would like to delete existing Hackathon events.**
 
-- [ ] #A05. **As Admin, I would like to trigger an event that divides teams/judges automatically.**
-  - Can this eventually be done automatically, X-hours/days prior to event start date/time?
+- [ ] #A05. **As Admin, I would like to manually trigger an event that divides teams/judges evenly.**
+  - Once an admin triggers the event to distribute teams/judges:
+    - Number of teams and participants per team should depend on total number of participants.
+    - This should assign a random Judge/Mentor to each team as well.
+    - To ensure a balanced range of skill levels in each team, the distribution algorithm should assign participants to teams based on their experience (LMS Module) ie. divvy out all Alumni first (if any), then MS4, MS3, MS2, MS1.
+    - The aim is to have between 4-7 participants per team ideally.
 
 - [ ] #A06. **As Admin, I would like to add / update / delete useful resources and links.**
 
@@ -166,8 +170,8 @@
   - Once all Judges have submitted their scores, an automatic tally of scores should determine the winning team.
   - This should also trigger the winning team's profile to allow them to update their shipping address.
 
-- [ ] #M02. **Admin Triggers Distribution**
-  - Once an admin triggers the event to distribute teams/judges:
+- [ ] #M02. **Automation of Team/Mentor Distribution**
+  - In lieu of #A05 (the manual event for distribution), this would be automated 48hrs prior to the official start date/time of the Hackathon:
     - Number of teams and participants per team should depend on total number of participants.
     - This should assign a random Judge/Mentor to each team as well.
     - To ensure a balanced range of skill levels in each team, the distribution algorithm should assign participants to teams based on their experience (LMS Module) ie. divvy out all Alumni first (if any), then MS4, MS3, MS2, MS1.
