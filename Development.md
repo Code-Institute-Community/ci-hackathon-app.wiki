@@ -3,7 +3,7 @@
 ## Table of contents
 
 1. [Forking the repo](./Development##Forking-the-repo---`IMPORTANT!`)
-2. [Development in Gitpod](./Development##Development-in-GitPod)
+2. [Development in Gitpod](./Development##env-setup)
 2. [Environment setup](.##Environment-setup)
 3. [Local setup](.##Local-setup) - you will still need to go through some of the steps in the environment setup
     1. [Required Software](.###Required-Software)
@@ -33,7 +33,7 @@ Working in GitPod will give you access to a Cloud IDE with most of the environme
 
 *If you choose to develop locally you can see how to proceed [here](##Local-setup-with-automated-scripts)*
 
-## Environment setup
+<a name="env-setup">## Environment setup</a>
 
 For working in GitPod here's the series of steps to take in order to proceed with development:
 
