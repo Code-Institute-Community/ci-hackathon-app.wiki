@@ -10,11 +10,15 @@
     2. [Setup with automated scripts](#local-setup-automated-scripts)
     3. [Mac / Linux](#local-setup-max-linux)
     4. [Windows](#local-setup-windows)
+    5. [What will it do?](#local-setup-what)
+    6. [What will it not do?](#local-setup-what-not)
+    7. [Where to continue?](#local-setup-continue)
 4. [Data Representation](#data-representation)
 5. [Committing your changes](#commiting-changes)
 6. [Creating a Pull Request (PR)](#pull-requests)
+    - [Guide to Pull Requests](#pull-requests-guide)
 
-<a name="forking"><h2>Forking the repo - `IMPORTANT!`<h2></a>
+<a name="forking"><h2>Forking the repo - `IMPORTANT!`</h2></a>
 
 - First, you'll need to **FORK** this repository onto your own GitHub account.
 - You can find the button to Fork in the top-right corner of this page.
@@ -23,7 +27,7 @@
 - **NOTE**: don't click the Gitpod button on this repository, you will have errors pushing any changes.
 - [> _A demo of these steps can be found on this video from our Workshop call (15OCT2020)_ <](https://youtu.be/L3ZxAXTvqEU)
 
-<a name="gitpod"><h2>Development in GitPod<h2></a>
+<a name="gitpod"><h2>Development in GitPod</h2></a>
 
 Please ensure development is done within a *virtual environment*, whether locally or on Gitpod.
 
@@ -66,7 +70,7 @@ For working in GitPod here's the series of steps to take in order to proceed wit
 
 <a name="local-setup"><h2>Local setup</h2></a>
 
-<a name="local-setup-software">h3>Required Software</h3></a>
+<a name="local-setup-software"><h3>Required Software</h3></a>
 
 In order to run this project locally on your own system, you will need the following installed (as a bare minimum):
 
@@ -234,9 +238,7 @@ winningProject: HackProject (FK)
     - **#S03** (Staff User Story #03)
     - **#A04** (Admin User Story #04)
 
----
-
-**Please use this guide when creating your PRs**
+<a name="pull-requests-guide"><h3>Please use this guide when creating your PRs</h3></a>
 - User Story ID:
   - list the user story #ID for easier tracking (eg: #P01, #S02, #M03, #A04)
 - Description of PR:
