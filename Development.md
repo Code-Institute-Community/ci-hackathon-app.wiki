@@ -3,7 +3,7 @@
 ## Table of contents
 
 1. [Forking the repo](./Development##Forking-the-repo---`IMPORTANT!`)
-2. [Development in Gitpod](.##Development-in-GitPod)
+2. [Development in Gitpod](./Development##Development-in-GitPod)
 2. [Environment setup](.##Environment-setup)
 3. [Local setup](.##Local-setup) - you will still need to go through some of the steps in the environment setup
     1. [Required Software](.###Required-Software)
