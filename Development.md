@@ -158,4 +158,20 @@ winningProject: HackProject (FK)
     - **#S03** (Staff User Story #03)
     - **#A04** (Admin User Story #04)
 
+---
+
+**Please use this guide when creating your PRs**
+- User Story ID:
+  - list the user story #ID for easier tracking (eg: #P01, #S02, #M03, #A04)
+- Description of PR:
+  - description about what you're requesting in the PR
+  - try to be thorough, but concise
+- Tests:
+  - list any testing you've done; manual or automated
+  - this could be code validation, unit tests, browser compatibility, responsiveness testing, etc.
+- Know bugs/errors:
+  - list any known bugs/errors, or outstanding items that are still present
+- Screenshots:
+  - you can paste screenshots directly into the PR if needed
+
 Happy Coding, and thanks for Contributing to the Code Institute Community!
