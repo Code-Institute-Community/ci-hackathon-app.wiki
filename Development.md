@@ -2,17 +2,17 @@
 
 ## Table of contents
 
-1. [Forking the repo](##Forking-the-repo---`IMPORTANT!`)
-2. [Development in Gitpod](##Development-in-GitPod)
-2. [Environment setup](##Environment-setup)
-3. [Local setup](##Local-setup) - you will still need to go through some of the steps in the environment setup
-    1. [Required Software](###Required-Software)
-    2. [Setup with automated scripts](###Setup-with-automated-scripts)
-    3. [Mac / Linux](###Mac-/-Linux)
-    4. [Windows](###Windows)
-4. [Data Representation](##Data-Representation)
-5. [Committing your changes](##Committing-your-changes)
-6. [Creating a Pull Request (PR)](##Creating-a-Pull-Request-(PR))
+1. [Forking the repo](.##Forking-the-repo---`IMPORTANT!`)
+2. [Development in Gitpod](.##Development-in-GitPod)
+2. [Environment setup](.##Environment-setup)
+3. [Local setup](.##Local-setup) - you will still need to go through some of the steps in the environment setup
+    1. [Required Software](.###Required-Software)
+    2. [Setup with automated scripts](.###Setup-with-automated-scripts)
+    3. [Mac / Linux](.###Mac-/-Linux)
+    4. [Windows](.###Windows)
+4. [Data Representation](.##Data-Representation)
+5. [Committing your changes](.##Committing-your-changes)
+6. [Creating a Pull Request (PR)](.##Creating-a-Pull-Request-(PR))
 
 ## Forking the repo - `IMPORTANT!`
 
