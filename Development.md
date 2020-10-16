@@ -8,13 +8,13 @@
 3. [Local setup](#local-setup) - you will still need to go through some of the steps in the environment setup
     1. [Required Software](#local-setup-software)
     2. [Setup with automated scripts](#local-setup-automated-scripts)
-    3. [Mac / Linux](#local-setup-max-linux)
+    3. [Mac / Linux](#local-setup-mac-linux)
     4. [Windows](#local-setup-windows)
     5. [What will it do?](#local-setup-what)
     6. [What will it not do?](#local-setup-what-not)
     7. [Where to continue?](#local-setup-continue)
 4. [Data Representation](#data-representation)
-5. [Committing your changes](#commiting-changes)
+5. [Committing your changes](#committing-changes)
 6. [Creating a Pull Request (PR)](#pull-requests)
     - [Guide to Pull Requests](#pull-requests-guide)
 
@@ -117,7 +117,7 @@ setup.bat
 - Setup any databases or run any migration commands.
 
 <a name="local-setup-continue"><h3>Where to continue?</h3></a>
-- Continue from step 3 in [Environment setup](##Environment-setup)
+- Continue from step 3 in [Environment setup](#env-setup)
 
 This will help with Issue:  https://github.com/Code-Institute-Community/ci-hackathon-app/issues/70 and speed up development when using local IDE like vscode
 
