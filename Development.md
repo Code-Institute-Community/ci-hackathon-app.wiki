@@ -2,19 +2,19 @@
 
 ## Table of contents
 
-1. [Forking the repo](./Development##Forking-the-repo---`IMPORTANT!`)
-2. [Development in Gitpod](./Development##env-setup)
-2. [Environment setup](.##Environment-setup)
-3. [Local setup](.##Local-setup) - you will still need to go through some of the steps in the environment setup
-    1. [Required Software](.###Required-Software)
-    2. [Setup with automated scripts](.###Setup-with-automated-scripts)
-    3. [Mac / Linux](.###Mac-/-Linux)
-    4. [Windows](.###Windows)
-4. [Data Representation](.##Data-Representation)
-5. [Committing your changes](.##Committing-your-changes)
-6. [Creating a Pull Request (PR)](.##Creating-a-Pull-Request-(PR))
+1. [Forking the repo](#forking)
+2. [Development in Gitpod](#gitpod)
+2. [Environment setup](#env-setup)
+3. [Local setup](#local-setup) - you will still need to go through some of the steps in the environment setup
+    1. [Required Software](#local-setup-software)
+    2. [Setup with automated scripts](#local-setup-automated-scripts)
+    3. [Mac / Linux](#local-setup-max-linux)
+    4. [Windows](#local-setup-windows)
+4. [Data Representation](#data-representation)
+5. [Committing your changes](#commiting-changes)
+6. [Creating a Pull Request (PR)](#pull-requests)
 
-## Forking the repo - `IMPORTANT!`
+<a name="forking">## Forking the repo - `IMPORTANT!`</a>
 
 - First, you'll need to **FORK** this repository onto your own GitHub account.
 - You can find the button to Fork in the top-right corner of this page.
@@ -23,7 +23,7 @@
 - **NOTE**: don't click the Gitpod button on this repository, you will have errors pushing any changes.
 - [> _A demo of these steps can be found on this video from our Workshop call (15OCT2020)_ <](https://youtu.be/L3ZxAXTvqEU)
 
-## Development in GitPod
+<a name="gitpod">## Development in GitPod</a>
 
 Please ensure development is done within a *virtual environment*, whether locally or on Gitpod.
 
@@ -64,9 +64,9 @@ For working in GitPod here's the series of steps to take in order to proceed wit
 10. Launch the Django project once again:
     - `python3 manage.py runserver`
 
-## Local setup
+<a name="local-setup">## Local setup</a>
 
-### Required Software
+<a name="local-setup-software">### Required Software</a>
 
 In order to run this project locally on your own system, you will need the following installed (as a bare minimum):
 
@@ -80,7 +80,7 @@ In order to run this project locally on your own system, you will need the follo
 To simplify the following setup steps the community has created automated setup scripts for Linux/Mac and Windows.
 Here is how you can execute them:
 
-### Mac / Linux
+<a name="local-setup-mac-linux">### Mac / Linux</a>
 1. Open Terminal
 2. Give execute permissions to file
 ```
@@ -91,7 +91,7 @@ chmod +x setup.sh
 ./setup.sh
 ```
 
-### Windows
+<a name="local-setup-windows">### Windows</a>
 
 **Requirements for Windows**
 - Python installed and **added to path**
@@ -104,22 +104,22 @@ chmod +x setup.sh
 setup.bat
 ``` 
 
-### What will this do?
+<a name="local-setup-what">### What will this do?</a>
 - Setup a virtual environment using pipenv
 - Copy and modify the `.env` (You still need to edit it and add your own `SECRET_KEY`)
 
-### What will it not do?
+<a name="local-setup-what-not">### What will it not do?</a>
 - Create any branches for you
 - Setup any databases or run any migration commands.
 
-### Where to continue?
+<a name="local-setup-continue">### Where to continue?</a>
 - Continue from step 3 in [Environment setup](##Environment-setup)
 
 This will help with Issue:  https://github.com/Code-Institute-Community/ci-hackathon-app/issues/70 and speed up development when using local IDE like vscode
 
 If you experience any issues with the automated scripts, please raise a new issue [here](https://github.com/Code-Institute-Community/ci-hackathon-app/issues)
 
-## Data Representation
+<a name="data-representation">## Data Representation</a>
 
 Once the database migrations and superuser have been successfully completed, Django should migrate the existing `migrations.py` files from each app to configure the following schema:
 
@@ -209,7 +209,7 @@ description: <TextField>
 winningProject: HackProject (FK)
 ```
 
-## Commiting your changes
+<a name="committing-changes">## Commiting your changes</a>
 
 - Once you're happy with all changes, you can commit and push your code to the appropriate branch:
     - `git add <files>`
@@ -217,7 +217,7 @@ winningProject: HackProject (FK)
     - `git push origin <BRANCH_NAME>`
     - *reminder: do **not** attempt to push to the **master** branch!*
 
-##  Creating a Pull Request (PR)
+<a name="pull-requests">##  Creating a Pull Request (PR)</a>
 - Finally, you will need to open a Pull Request on GitHub, detailing all required information:
   - From your forked repo, the PR should look something like this:
     - *base repository*: **Code-Institute-Community/ci-hackathon-app**
