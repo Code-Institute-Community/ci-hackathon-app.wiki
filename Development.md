@@ -1,6 +1,20 @@
 # Development
 
-`IMPORTANT!`
+## Table of contents
+
+1. [Forking the repo](##Forking-the-repo---`IMPORTANT!`)
+2. [Development in Gitpod](##Development-in-GitPod)
+2. [Environment setup](##Environment-setup)
+3. [Local setup](##Local-setup) - you will still need to go through some of the steps in the environment setup
+    1. [Required Software](###Required-Software)
+    2. [Setup with automated scripts](###Setup-with-automated-scripts)
+    3. [Mac / Linux](###Mac-/-Linux)
+    4. [Windows](###Windows)
+4. [Data Representation](##Data-Representation)
+5. [Committing your changes](##Committing-your-changes)
+6. [Creating a Pull Request (PR)](##Creating-a-Pull-Request-(PR))
+
+## Forking the repo - `IMPORTANT!`
 
 - First, you'll need to **FORK** this repository onto your own GitHub account.
 - You can find the button to Fork in the top-right corner of this page.
@@ -9,18 +23,19 @@
 - **NOTE**: don't click the Gitpod button on this repository, you will have errors pushing any changes.
 - [> _A demo of these steps can be found on this video from our Workshop call (15OCT2020)_ <](https://youtu.be/L3ZxAXTvqEU)
 
+## Development in GitPod
+
 Please ensure development is done within a *virtual environment*, whether locally or on Gitpod.
 
 Our current preference is to have contributors work directly in **Gitpod**, to avoid any possible implications that may arise from not using a virtual environment.
 
-In order to run this project locally on your own system, you will need the following installed (as a bare minimum):
+Working in GitPod will give you access to a Cloud IDE with most of the environment already out of the box and will avoid you having to set up most of the environment locally.
 
-- [Python3](https://www.python.org/downloads) to run the application.
-- [PIP](https://pip.pypa.io/en/stable/installing) to install all app requirements.
-- [GIT](https://www.atlassian.com/git/tutorials/install-git) for cloning and version control.
-- [Microsoft Visual Studio Code](https://code.visualstudio.com) (*or any suitable IDE*).
+*If you choose to develop locally you can see how to proceed [here](##Local-setup-with-automated-scripts)*
 
-Next, there's a series of steps to take in order to proceed with development:
+## Environment setup
+
+For working in GitPod here's the series of steps to take in order to proceed with development:
 
 1. Create a `.env` file with the specified variables.
     - `touch .env`
@@ -48,6 +63,63 @@ Next, there's a series of steps to take in order to proceed with development:
     - (assign your own admin *username*, *email*, and *secure password*)
 10. Launch the Django project once again:
     - `python3 manage.py runserver`
+
+## Local setup
+
+### Required Software
+
+In order to run this project locally on your own system, you will need the following installed (as a bare minimum):
+
+- [Python3](https://www.python.org/downloads) to run the application.
+- [PIP](https://pip.pypa.io/en/stable/installing) to install all app requirements.
+- [GIT](https://www.atlassian.com/git/tutorials/install-git) for cloning and version control.
+- [Microsoft Visual Studio Code](https://code.visualstudio.com) (*or any suitable IDE*).
+
+### Setup with automated scripts
+
+To simplify the following setup steps the community has created automated setup scripts for Linux/Mac and Windows.
+Here is how you can execute them:
+
+### Mac / Linux
+1. Open Terminal
+2. Give execute permissions to file
+```
+chmod +x setup.sh
+```
+3. Run the setup file
+```
+./setup.sh
+```
+
+### Windows
+
+**Requirements for Windows**
+- Python installed and **added to path**
+
+**Setup**
+1. Open Powershell from the Windows menu (or right-click on the folder
+2. Navigate to the folder
+1. Run the file
+```
+setup.bat
+``` 
+
+### What will this do?
+- Setup a virtual environment using pipenv
+- Copy and modify the `.env` (You still need to edit it and add your own `SECRET_KEY`)
+
+### What will it not do?
+- Create any branches for you
+- Setup any databases or run any migration commands.
+
+### Where to continue?
+- Continue from step 3 in [Environment setup](##Environment-setup)
+
+This will help with Issue:  https://github.com/Code-Institute-Community/ci-hackathon-app/issues/70 and speed up development when using local IDE like vscode
+
+If you experience any issues with the automated scripts, please raise a new issue [here](https://github.com/Code-Institute-Community/ci-hackathon-app/issues)
+
+## Data Representation
 
 Once the database migrations and superuser have been successfully completed, Django should migrate the existing `migrations.py` files from each app to configure the following schema:
 
@@ -137,11 +209,15 @@ description: <TextField>
 winningProject: HackProject (FK)
 ```
 
+## Commiting your changes
+
 - Once you're happy with all changes, you can commit and push your code to the appropriate branch:
     - `git add <files>`
     - `git commit -m "#ID: Your commit message details"`
     - `git push origin <BRANCH_NAME>`
     - *reminder: do **not** attempt to push to the **master** branch!*
+
+##  Creating a Pull Request (PR)
 - Finally, you will need to open a Pull Request on GitHub, detailing all required information:
   - From your forked repo, the PR should look something like this:
     - *base repository*: **Code-Institute-Community/ci-hackathon-app**
