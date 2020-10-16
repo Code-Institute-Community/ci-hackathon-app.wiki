@@ -32,7 +32,7 @@ Next, there's a series of steps to take in order to proceed with development:
     - `git checkout -b new_branch_name` (*create new branch*)
     - `git checkout branch_name` (*go to an existing branch*)
 4. Ensure that you have both **origin** and **upstream** remotes on your forked project.
-    - `git remove -v` (*view the remotes*)
+    - `git remote -v` (*view the remotes*)
 5. Pull any updates from the **master** upstream branch, onto your current branch:
     - `git pull upstream master`
 6. Launch the Django project:
