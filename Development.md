@@ -27,19 +27,19 @@
 - **NOTE**: don't click the Gitpod button on this repository, you will have errors pushing any changes.
 - [> _A demo of these steps can be found on this video from our Workshop call (15OCT2020)_ <](https://youtu.be/L3ZxAXTvqEU)
 
-<a name="gitpod"><h2>Development in GitPod</h2></a>
+<a name="gitpod"><h2>Development in Gitpod</h2></a>
 
 Please ensure development is done within a *virtual environment*, whether locally or on Gitpod.
 
 Our current preference is to have contributors work directly in **Gitpod**, to avoid any possible implications that may arise from not using a virtual environment.
 
-Working in GitPod will give you access to a Cloud IDE with most of the environment already out of the box and will avoid you having to set up most of the environment locally.
+Working in Gitpod will give you access to a Cloud IDE with most of the environment already out of the box and will avoid you having to set up most of the environment locally.
 
 *If you choose to develop locally you can see how to proceed [here](##Local-setup-with-automated-scripts)*
 
 <a name="env-setup"><h2>Environment setup</h2></a>
 
-For working in GitPod here's the series of steps to take in order to proceed with development:
+For working in Gitpod here's the series of steps to take in order to proceed with development:
 
 1. Create a `.env` file with the specified variables.
     - `touch .env`
