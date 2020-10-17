@@ -35,11 +35,11 @@ Our current preference is to have contributors work directly in **Gitpod**, to a
 
 Working in Gitpod will give you access to a Cloud IDE with most of the environment already out of the box and will avoid you having to set up most of the environment locally.
 
-*If you choose to develop locally you can see how to proceed [here](##Local-setup-with-automated-scripts)*
+*If you choose to develop locally, you can see how to proceed [here](##Local-setup-with-automated-scripts)*
 
 <a name="env-setup"><h2>Environment setup</h2></a>
 
-For working in Gitpod here's the series of steps to take in order to proceed with development:
+For working in Gitpod, here's the series of steps to take in order to proceed with development:
 
 1. Create a `.env` file with the specified variables.
     - `touch .env`
@@ -81,7 +81,7 @@ In order to run this project locally on your own system, you will need the follo
 
 <a name="local-setup-automated-scripts"><h3>Setup with automated scripts</h3></a>
 
-To simplify the following setup steps the community has created automated setup scripts for Linux/Mac and Windows.
+To simplify the following setup steps, the community has created automated setup scripts for Linux/Mac and Windows.
 Here is how you can execute them:
 
 <a name="local-setup-mac-linux"><h3>Mac / Linux</h3></a>
@@ -119,7 +119,7 @@ setup.bat
 <a name="local-setup-continue"><h3>Where to continue?</h3></a>
 - Continue from step 3 in [Environment setup](#env-setup)
 
-This will help with Issue:  https://github.com/Code-Institute-Community/ci-hackathon-app/issues/70 and speed up development when using local IDE like vscode
+This will help with Issue:  https://github.com/Code-Institute-Community/ci-hackathon-app/issues/70 and speed up development when using local IDE like VSCode.
 
 If you experience any issues with the automated scripts, please raise a new issue [here](https://github.com/Code-Institute-Community/ci-hackathon-app/issues)
 
