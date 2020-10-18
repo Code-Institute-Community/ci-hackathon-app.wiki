@@ -1,1 +1,1 @@
-[Working with Forks](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/documentation/forking.md)
+**[Working with Forks](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/documentation/forking.md)**
