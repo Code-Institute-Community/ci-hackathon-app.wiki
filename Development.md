@@ -3,6 +3,7 @@
 ## Table of contents
 
 1. [Forking the repo](#forking)
+    * [Working with forks](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/documentation/forking.md) 
 2. [Development in Gitpod](#gitpod)
 2. [Environment setup](#env-setup)
 3. [Local setup](#local-setup) - you will still need to go through some of the steps in the environment setup
@@ -21,6 +22,7 @@
 <a name="forking"><h2>Forking the repo - `IMPORTANT!`</h2></a>
 
 - First, you'll need to **FORK** this repository onto your own GitHub account.
+- Read our guide on [working with forks](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/documentation/forking.md)
 - You can find the button to Fork in the top-right corner of this page.
 - [> _Read more information about Forking a Repository here_ <](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/fork-a-repo)
 - Once you have the repo forked, you can either clone your new repo locally, or work on it directly in Gitpod.
