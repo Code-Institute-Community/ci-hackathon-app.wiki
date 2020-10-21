@@ -16,13 +16,14 @@
 
 ![Hackathon Participant Use-Case](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/documentation/hackathon-use-case--participant.png?raw=true "Hackathon Participant Use-Case")
 
-- [ ] #P01. **As Participant, I would like to register an account.**
+- [x] #P01. **As Participant, I would like to register an account.**
   - Registration should include the following details:
     - First Name
     - Last Name
     - Email Address
     - Password
     - Slack Display Name
+    - Org
     - Current Module on LMS
       - dropdown options
       - includes option for alumni
@@ -38,6 +39,7 @@
     - Last Name
     - Email Address
     - Slack Display Name
+    - Org
     - Current Module on LMS
       - dropdown options
       - includes option for alumni
@@ -45,7 +47,9 @@
       - hidden by default
       - is enabled only if part of a winning team
 
-- [ ] #P04. **As Participant, I would like to see a list of any upcoming Hackathons.**
+- [x] #P04. **As Participant, I would like to see a list of any upcoming Hackathons.**
+    - If they are from an org, they should only see public Hackathons and their Org's Hackathons. 
+    - Only Hackathons with status published should be viewable
 
 - [ ] #P05. **As Participant, I would like to enroll for an upcoming Hackathon.**
 
@@ -58,16 +62,18 @@
     - Slack Display Names of Members
 
 - [ ] #P08. **As Participant, I would like to view useful resources and links.**
+    * Useful Resources (in progress)
+    * FAQs
 
-- [ ] #P09. **As Participant, I would like to submit our Hackathon entry.**
-  - Submissions should include:
+- [ ] #P09. **As Participant, I would like to submit our Hackathon Project.**
+  - Hackathon Project Submissions should include:
     - Team Name
     - Name of Team Speaker during presentations
     - Link to Source Code / Repository
     - Link to Deployed Site
     - Consent option to share deployed site on CI social media
 
-- [ ] #P10. **As Participant, I would like to see the Judging criteria.**
+- [x] #P10. **As Participant, I would like to see the Judging criteria.**
 
 - [ ] #P11. **As Participant, I would like to withdraw from a Hackathon event.**
   - Only available until the teams/judges are dispersed automatically.
@@ -81,13 +87,14 @@
 
 ![Hackathon Staff/Judge Use-Case](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/documentation/hackathon-use-case--judge.png?raw=true "Hackathon Staff/Judge Use-Case")
 
-- [ ] #S01. **As Staff, I would like to register an account.**
+- [x] #S01. **As Staff, I would like to register an account.**
   - Registration should include the following details:
     - First Name
     - Last Name
     - Email Address
     - Password
     - Slack Display Name
+    - Org
     - Registration Code
       - changes with each Hackathon
 
@@ -100,9 +107,14 @@
     - Email Address
     - Slack Display Name
 
-- [ ] #S04. **As Staff, I would like to see a list of any upcoming Hackathons.**
+- [x] #S04. **As Staff, I would like to see a list of any upcoming Hackathons.**
+    - If they are from an org, they should only see public Hackathons and their Org's Hackathons. 
+    - Only Hackathons with status published should be viewable
+    - (if Admin) should see the drafts they created
 
 - [ ] #S05. **As Staff, I would like to view useful resources and links.**
+    * Useful Resources (in progress)
+    * FAQs
 
 - [ ] #S06. **As Staff, I would like to enroll to be a Judge on the next Hackathon.**
 
@@ -111,7 +123,7 @@
     - Team Name
     - Slack Display Names of Members
 
-- [ ] #S08. **As Staff, I would like to Judge each submission.**
+- [ ] #S08. **As Staff, I would like to Judge each Hackathon Project Submission.**
   - Becomes available only after a Hackathon End Date/Time
   - Judging per team using the standard criteria:
     - Presentation and Adherence to Theme (1-15 dropdown score)
@@ -138,6 +150,10 @@
   - Hackathon End Date/Time
   - Hackathon Theme
   - Hackathon Description
+  - Status (draft/published/deleted; default: draft)
+  - Org (default: CodeInstitute)
+       - If the value is CodeInstitute, then it's public
+       - Else only participants from that Org (and Staff/Admins) should see it
 
 - [ ] #A03. **As Admin, I would like to update existing Hackathon events.**
   - Hackathon Name
