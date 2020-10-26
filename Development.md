@@ -64,10 +64,12 @@ For working in Gitpod, here's the series of steps to take in order to proceed wi
     - `CTRL+C` (*stop the app*)
     - `python3 manage.py makemigrations`
     - `python3 manage.py migrate`
-9. In order to access the Django *Admin Panel*, you must generate a superuser:
+10. Seed default data such as a standard adminuser and some additional development data:
+    - `scripts/seed.sh`
+11. In order to access the Django *Admin Panel*, you must generate a superuser:
     - `python3 manage.py createsuperuser`
     - (assign your own admin *username*, *email*, and *secure password*)
-10. Launch the Django project once again:
+12. Launch the Django project once again:
     - `python3 manage.py runserver`
 
 <a name="local-setup"><h2>Local setup</h2></a>
