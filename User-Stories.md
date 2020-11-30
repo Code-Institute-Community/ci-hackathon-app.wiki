@@ -9,6 +9,7 @@
 - **S** = *Staff*
 - **A** = *Admin*
 - **M** = *Miscellaneous*
+- **T** = *Templating*
 
 ---
 
@@ -17,6 +18,7 @@
 ![Hackathon Participant Use-Case](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/documentation/hackathon-use-case--participant.png?raw=true "Hackathon Participant Use-Case")
 
 - [x] #P01. **As Participant, I would like to register an account.**
+  - See #M00.
   - Registration should include the following details:
     - First Name
     - Last Name
@@ -31,9 +33,12 @@
       - provided by CI
       - changes with each Hackathon
 
-- [ ] #P02. **As Participant, I would like to reset my account password.**
+- [x] #P02. **As Participant, I would like to reset my account password.**
+  - See #M00.
 
-- [ ] #P03. **As Participant, I would like to update my profile.**
+- [x] #P03. **As Participant, I would like to update my profile.**
+  - [PR#98](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/98)
+  - [PR#115](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/115)
   - Editable profile details should include:
     - First Name
     - Last Name
@@ -48,24 +53,31 @@
       - is enabled only if part of a winning team
 
 - [x] #P04. **As Participant, I would like to see a list of any upcoming Hackathons.**
-    - If they are from an org, they should only see public Hackathons and their Org's Hackathons. 
-    - Only Hackathons with status published should be viewable
+  - [PR#76](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/76)
+  - [PR#105](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/105)
+  - [PR#108](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/108)
+  - If they are from an org, they should only see public Hackathons and their Org's Hackathons. 
+  - Only Hackathons with status published should be viewable
 
-- [ ] #P05. **As Participant, I would like to enroll for an upcoming Hackathon.**
+- [x] #P05. **As Participant, I would like to enroll for an upcoming Hackathon.**
+  - [PR#113](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/113)
 
 - [ ] #P06. **As Participant, I would like to be assigned to a team during a Hackathon.**
   - This should eventually be automatic once an Admin triggers an event to divide participants into teams.
 
 - [ ] #P07. **As Participant, I would like to view my team's information.**
+  - [PR#119](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/119)
   - Visible items should only include:
     - Team Name
     - Slack Display Names of Members
 
-- [ ] #P08. **As Participant, I would like to view useful resources and links.**
-    * Useful Resources (in progress)
-    * FAQs
+- [x] #P08. **As Participant, I would like to view useful resources and links.**
+  - [PR#77](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/77)
+  - Useful Resources (in progress)
+  - FAQs
 
-- [ ] #P09. **As Participant, I would like to submit our Hackathon Project.**
+- [x] #P09. **As Participant, I would like to submit our Hackathon Project.**
+  - [PR#87](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/87)
   - Hackathon Project Submissions should include:
     - Team Name
     - Name of Team Speaker during presentations
@@ -74,8 +86,10 @@
     - Consent option to share deployed site on CI social media
 
 - [x] #P10. **As Participant, I would like to see the Judging criteria.**
+  - [PR#66](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/66)
 
-- [ ] #P11. **As Participant, I would like to withdraw from a Hackathon event.**
+- [x] #P11. **As Participant, I would like to withdraw from a Hackathon event.**
+  - See #P05.
   - Only available until the teams/judges are dispersed automatically.
 
 - [ ] #P12. **As Participant, I should be able to add my shipping address if my team won.**
@@ -88,6 +102,7 @@
 ![Hackathon Staff/Judge Use-Case](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/documentation/hackathon-use-case--judge.png?raw=true "Hackathon Staff/Judge Use-Case")
 
 - [x] #S01. **As Staff, I would like to register an account.**
+  - See #M00.
   - Registration should include the following details:
     - First Name
     - Last Name
@@ -98,9 +113,11 @@
     - Registration Code
       - changes with each Hackathon
 
-- [ ] #S02. **As Staff, I would like to reset my account password.**
+- [x] #S02. **As Staff, I would like to reset my account password.**
+  - See #M00.
 
-- [ ] #S03. **As Staff, I would like to update my profile.**
+- [x] #S03. **As Staff, I would like to update my profile.**
+  - See #P03.
   - Editable profile details should include:
     - First Name
     - Last Name
@@ -108,22 +125,28 @@
     - Slack Display Name
 
 - [x] #S04. **As Staff, I would like to see a list of any upcoming Hackathons.**
-    - If they are from an org, they should only see public Hackathons and their Org's Hackathons. 
-    - Only Hackathons with status published should be viewable
-    - (if Admin) should see the drafts they created
+  - See #P05.
+  - If they are from an org, they should only see public Hackathons and their Org's Hackathons. 
+  - Only Hackathons with status published should be viewable
+  - (if Admin) should see the drafts they created
 
-- [ ] #S05. **As Staff, I would like to view useful resources and links.**
-    * Useful Resources (in progress)
-    * FAQs
+- [x] #S05. **As Staff, I would like to view useful resources and links.**
+  - See #P08.
+  - Useful Resources (in progress)
+  - FAQs
 
-- [ ] #S06. **As Staff, I would like to enroll to be a Judge on the next Hackathon.**
+- [x] #S06. **As Staff, I would like to enroll to be a Judge on the next Hackathon.**
+  - [PR#90](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/90)
 
 - [ ] #S07. **As Staff, I would like to view all teams' information.**
+  - [PR#119](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/119)
   - Visible items should only include:
     - Team Name
     - Slack Display Names of Members
 
-- [ ] #S08. **As Staff, I would like to Judge each Hackathon Project Submission.**
+- [x] #S08. **As Staff, I would like to Judge each Hackathon Project Submission.**
+  - [PR#81](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/81)
+  - [PR#103](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/103)
   - Becomes available only after a Hackathon End Date/Time
   - Judging per team using the standard criteria:
     - Presentation and Adherence to Theme (1-15 dropdown score)
@@ -133,7 +156,8 @@
     - Awesomeness (1-10 dropdown score)
   - Cannot edit scores once submitted
 
-- [ ] #S09. **As Staff, I would like to withdraw as a Hackathon Judge.**
+- [x] #S09. **As Staff, I would like to withdraw as a Hackathon Judge.**
+  - See #S06.
   - Only available until the teams/judges are dispersed automatically.
 
 ---
@@ -142,9 +166,11 @@
 
 ![Hackathon Staff/Admin Use-Case](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/documentation/hackathon-use-case--organizer.png?raw=true "Hackathon Staff/Admin Use-Case")
 
-- [ ] #A01. **As Admin, I would like to be able to do any/all items that Staff have.**
+- [x] #A01. **As Admin, I would like to be able to do any/all items that Staff have.**
+  - No longer applicable / divided across other user stories.
 
-- [ ] #A02. **As Admin, I would like to create new Hackathon events.**
+- [x] #A02. **As Admin, I would like to create new Hackathon events.**
+  - [PR#99](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/99)
   - Hackathon Name
   - Hackathon Start Date/Time
   - Hackathon End Date/Time
@@ -155,14 +181,16 @@
        - If the value is CodeInstitute, then it's public
        - Else only participants from that Org (and Staff/Admins) should see it
 
-- [ ] #A03. **As Admin, I would like to update existing Hackathon events.**
+- [x] #A03. **As Admin, I would like to update existing Hackathon events.**
+  - [PR#106](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/106)
   - Hackathon Name
   - Hackathon Start Date/Time
   - Hackathon End Date/Time
   - Hackathon Theme
   - Hackathon Description
 
-- [ ] #A04. **As Admin, I would like to delete existing Hackathon events.**
+- [x] #A04. **As Admin, I would like to delete existing Hackathon events.**
+  - [PR#100](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/100)
 
 - [ ] #A05. **As Admin, I would like to manually trigger an event that divides teams/judges evenly.**
   - Once an admin triggers the event to distribute teams/judges:
@@ -171,18 +199,27 @@
     - To ensure a balanced range of skill levels in each team, the distribution algorithm should assign participants to teams based on their experience (LMS Module) ie. divvy out all Alumni first (if any), then MS4, MS3, MS2, MS1.
     - The aim is to have between 4-7 participants per team ideally.
 
-- [ ] #A06. **As Admin, I would like to add / update / delete useful resources and links.**
+- [x] #A06. **As Admin, I would like to add / update / delete useful resources and links.**
+  - [PR#102](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/102)
 
 - [ ] #A07. **As Admin, I would like to update Judges scoring criteria.**
 
 - [ ] #A08. **As Admin, I would like to view winner's shipping addresses.**
   - This is so we know where to send prizes to winning teams.
 
+- [ ] #A09. **As Admin, I would like to trigger an event to award the winning project(s) based on the judges scores and send a notification to all participants.**
+
 ---
 
 ## Miscellaneous User Stories
 
-- [ ] #M01. **Judging Automation**
+- [x] #M00. **As a User, I would like to register an account.**
+  - [PR#83](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/83)
+  - [PR#89](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/89)
+  - [PR#97](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/97)
+
+- [x] #M01. **Judging Automation**
+  - [PR#112](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/112)
   - Once all Judges have submitted their scores, an automatic tally of scores should determine the winning team.
   - This should also trigger the winning team's profile to allow them to update their shipping address.
 
@@ -203,3 +240,42 @@
       - 131-140 participants = 26-28 teams with approximately 5 per team
       - 141-150 participants = 28-30 teams with approximately 5 per team
       - 151+ participants = need to discuss with Community Manager
+
+- [x] #M03. **Include base setup files and static**
+  - [PR#52](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/52)
+  - [PR#62](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/62)
+
+- [x] #M05. **Creating Hackathon Database Models**
+  - [PR#72](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/72)
+
+- [x] #M06. **As a User, I would like to see my account.**
+  - [PR#69](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/69)
+
+- [x] #M08. **Build test data**
+  - [PR#104](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/104)
+  - [PR#111](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/111)
+
+- [x] #M09. **Participant profile page**
+  - [PR#110](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/110)
+
+- [x] #M10. **Update Hackathon and Profile model with new fields.**
+  - [PR#95](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/95)
+  - [PR#101](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/101)
+
+- [ ] #M11. **Display Hackathon details**
+  - See #P07.
+  - [PR#119](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/119)
+
+---
+
+## Templating User Stories
+
+- [x] #T01. **Footer Content & Styling**
+  - [PR#74](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/74)
+
+- [x] #T03. **Landing page**
+  - [PR#80](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/80)
+
+- [x] #T04. **Update all_auth templates**
+  - [PR#118](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/118)
+
