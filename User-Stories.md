@@ -6,6 +6,7 @@
 - [x] *successfully implemented*
 
 - **P** = *Participant*
+- **ME** = *Mentor*
 - **S** = *Staff*
 - **A** = *Admin*
 - **M** = *Miscellaneous*
@@ -62,10 +63,10 @@
 - [x] #P05. **As Participant, I would like to enroll for an upcoming Hackathon.**
   - [PR#113](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/113)
 
-- [ ] #P06. **As Participant, I would like to be assigned to a team during a Hackathon.**
+- [x] #P06. **As Participant, I would like to be assigned to a team during a Hackathon.**
   - This should eventually be automatic once an Admin triggers an event to divide participants into teams.
 
-- [ ] #P07. **As Participant, I would like to view my team's information.**
+- [x] #P07. **As Participant, I would like to view my team's information.**
   - [PR#119](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/119)
   - Visible items should only include:
     - Team Name
@@ -94,6 +95,28 @@
 
 - [ ] #P12. **As Participant, I should be able to add my shipping address if my team won.**
   - Enables profile editable field.
+
+- [x] #P13. **Simplify signup process for new users. **
+
+- [ ] #P14. **As Participant, I want to see a view for all Hackathons I have enrolled in.**
+
+---
+
+## Mentor User Stories
+
+- [ ] #ME01. **As Mentor, I would like to enroll as Mentor for a Hackathon event.**
+
+- [ ] #ME02. **As Mentor, I would like to see all previously mentored Hackathons and Teams.**
+
+- [ ] #ME03. **As Mentor, I would like to assigned to one or more teams during a Hackathon event.**
+
+- [ ] #ME04. **As Mentor, I would like to be able to see the team's information during a Hackathon event.**
+
+- [ ] #ME05. **As Mentor, I would like to be displayed on the team's page and/or showcase page.**
+
+- [ ] #ME06. **As Mentor, I would like to be able to either leave a comment for the team or have input into the scoring.**
+
+- [ ] #ME07. **As Mentor, I would like to receive recognition for one of my teams winning a Hackathon award.**
 
 ---
 
@@ -192,7 +215,7 @@
 - [x] #A04. **As Admin, I would like to delete existing Hackathon events.**
   - [PR#100](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/100)
 
-- [ ] #A05. **As Admin, I would like to manually trigger an event that divides teams/judges evenly.**
+- [x] #A05. **As Admin, I would like to manually trigger an event that divides teams/judges evenly.**
   - Once an admin triggers the event to distribute teams/judges:
     - Number of teams and participants per team should depend on total number of participants.
     - This should assign a random Judge/Mentor to each team as well.
@@ -202,12 +225,26 @@
 - [x] #A06. **As Admin, I would like to add / update / delete useful resources and links.**
   - [PR#102](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/102)
 
-- [ ] #A07. **As Admin, I would like to update Judges scoring criteria.**
+- [x] #A07. **As Admin, I would like to update Judges scoring criteria.**
 
 - [ ] #A08. **As Admin, I would like to view winner's shipping addresses.**
   - This is so we know where to send prizes to winning teams.
 
-- [ ] #A09. **As Admin, I would like to trigger an event to award the winning project(s) based on the judges scores and send a notification to all participants.**
+- [x] #A09. **As Admin, I would like to trigger an event to award the winning project(s) based on the judges scores and send a notification to all participants.**
+
+- [x] #A10. **As Admin, I would like to change the status of a hackathon.**
+
+- [ ] #A11. **As Admin, I would like to send a notification to all participants about the winners of the hackathon.**
+
+- [x] #A12. **As Admin, I would like to edit the award categories for a hackathon.**
+
+- [x] #A13. **As Admin, I would like to edit the default hackathon image.**
+
+- [ ] #A14. **As Admin, I would like to create public Hackathons for which external users can sign up (even though Slack signin is enabled).**
+
+- [x] #A15. **As Admin, I would like to be able to view the count and details of participants of a hackathon.**
+
+- [ ] #A16. **#A16. As Admin, I would like to assign a mentor to a team.**
 
 ---
 
@@ -262,9 +299,24 @@
   - [PR#95](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/95)
   - [PR#101](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/101)
 
-- [ ] #M11. **Display Hackathon details**
+- [x] #M11. **Display Hackathon details**
   - See #P07.
   - [PR#119](https://github.com/Code-Institute-Community/ci-hackathon-app/pull/119)
+
+- [x] #M12. **Landing page data**
+
+- [ ] #M13: **Move resources to hackathon and/or allow for hackathon specific resources (and maybe participants to add resources) **
+
+- [ ] #M14. **Misc cleanup changes and improvements.**
+  - Continuous User Story for maintenance
+
+- [x] #M15. **Change signup/login to use slack user name as username and validate against Slack workspace.**
+
+- [x] #M16. **Remove judges scores from scoring if they have not scored all teams' projects.**
+
+- [x] #M17. **Add CI anonymous profile image instead of current profile image.**
+
+- [ ] #M18. **Implement display of hackathon awards on user profile, team page and/or hackathon detail view. **
 
 ---
 
